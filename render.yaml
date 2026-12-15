@@ -3,12 +3,9 @@ services:
   - type: web
     name: veriscope
     runtime: docker
-    plan: starter            # free plan works for photos; video needs the RAM of a paid plan
+    plan: free               # demo tier; video analysis may exceed its available RAM
     healthCheckPath: /healthz
-    disk:
-      name: veriscope-data
-      mountPath: /data
-      sizeGB: 5
+    # No persistent disk: uploads and evidence may disappear after restarts or redeploys.
     envVars:
       - key: GEMINI_API_KEY
         sync: false          # paste it in the Render dashboard, never in the repo
