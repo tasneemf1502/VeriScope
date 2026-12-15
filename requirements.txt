@@ -1,0 +1,6 @@
+Flask>=3.0
+Pillow>=10.0
+numpy>=1.26
+yt-dlp>=2025.1.1
+static-ffmpeg>=2.5
+gunicorn>=22.0; sys_platform != "win32"

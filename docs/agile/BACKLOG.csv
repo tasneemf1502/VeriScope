@@ -1,0 +1,21 @@
+id,epic,story,priority,size,status
+1,Core,As a user I can upload a photo and get a verdict with heatmaps,P1,L,Done
+2,Core,As a user I get 7 independent photo checks fused into one score,P1,L,Done
+3,Core,As a user I can keep cases and a chain-of-custody log,P2,M,Done
+4,Origin,As a user I can see a clue board that never claims a verified source,P2,M,Done
+5,AI,As a user I can ask an AI buddy to explain a result in plain words,P2,M,Done
+6,Video,As a user I can upload a video and see a timeline of suspected edit points,P1,L,Done
+7,Video,As a user I get 9 video checks (metadata; structure; timing; GOP; cuts; frozen frames; source noise; frame forensics; AI marks),P1,L,Done
+8,Audio,As a user I can upload audio and get 8 checks with exact timestamps,P1,L,Done
+9,Audio,As a user I get the soundtrack of a video checked too,P2,M,Done
+10,Links,As a user I can paste a YouTube or Instagram link,P1,M,Done
+11,Links,As a user I can paste a direct file link safely (no internal addresses),P1,M,Done
+12,UX,As a user I get a Gen-Z look that works on my phone,P1,M,Done
+13,Ops,As an admin I can deploy with Docker and protect it with a password,P1,M,Done
+14,Quality,As a dev I get automatic tests on every push,P2,S,Done
+15,Quality,As a user I get accuracy numbers from a labelled set of real edited videos,P1,L,Todo
+16,Video,As a user I get face-swap / lip-sync deepfake detection (needs a trained model),P2,L,Todo
+17,Audio,As a user I get cloned-voice detection with a trained model,P2,L,Todo
+18,Video,As a user I get dissolve/fade detection in the cut finder,P3,M,Todo
+19,Ops,As an admin I can run several worker processes (move jobs to Redis),P3,M,Todo
+20,Links,As a user I can analyse TikTok and X links with tested cookies support,P3,M,Todo
