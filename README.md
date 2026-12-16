@@ -2,6 +2,8 @@
 
 Check **photos, videos, audio and YouTube / Instagram links** for edits, splices and AI. For video and audio it shows **exactly where** in the timeline something was cut, joined, frozen or pasted.
 
+**Live demo:** [veriscope-7btn.onrender.com](https://veriscope-7btn.onrender.com)
+
 | Type | Checks | What you get |
 |---|---|---|
 | 📸 Photo | 7 (metadata, file structure, ELA, noise, frequency, copy-move, synthetic) | verdict + heatmaps |
